@@ -36,7 +36,7 @@ GPT Image 2.6 Flare is OpenAI GPT Image 2.6 Flare variant with crisp typography 
 
 - **63** prompts in this collection
 - **9** Category
-- Last updated: 2026-12-20
+- Last updated: 2026-12-21
 - apimart.ai/model/gpt-image-2-6-flare
 
 ## Browse by Category
